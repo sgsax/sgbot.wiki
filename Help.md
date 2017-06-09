@@ -1,5 +1,6 @@
 # Available commands for sgbot (prefix with !):
- 
+
+* `0lunch`: How long until next Friday lunch? 
 * `8ball`: The Magic 8 Ball
 * `bofh`: Display witty fortunes for sysadmins
 * `calc <formula>`: Simple, in-line calculator, evaluates <formula> and returns the answer
@@ -16,6 +17,7 @@
 * `idm`: When is it IDM time?
 * `kahn`: play Khan sound
 * `linus`: witty fuck off that only Linus Torvalds could say (FOAAS)
+* `lunch`: how long until next K-SLUG lunch?
 * `no`: fuck no (FOAAS)
 * `off <name>`: tell <name> to fuck off (FOAAS)
 * `rfo [<name>]`: random FOAAS selection (FOAAS)
