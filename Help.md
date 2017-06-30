@@ -40,3 +40,15 @@
 * `woot [img] [buy]`: Display today's Woot.com special, optionally include image and/or "buy now" URL
 * `yeah <name>`: fuck yeah! (FOAAS)
 * `you <name>`: tell <name>, fuck you (FOAAS)
+
+## Special set of commands just for RT (requires the bot to have rt-cli and a local configuration for RT)
+* `rtdel|rtdelete <ticket>`: delete the specified ticket
+* `rtres|rtresolve <ticket>`: resolve the specified ticket
+* `rttake <ticket>`: take the specified unowned ticket for yourself (as specified in local RT config)
+* `rtgive <ticket> <user>`: assign the specified ticket to the specified user
+* `rtuntake <ticket>`: revert ownership of the specified ticket to nobody
+* `rtsteal <ticket>`: steal the specified already-owned ticket for yourself (as specified in local RT config)
+* `rtcomment <ticket> <comment>`: add a comment to the specified ticket
+* `rtreq <ticket> <requestor email>`: assign the specified email as the requestor for the specified ticket
+* `rtcc <ticket> <cc email>`: add the specified email as a CC for the specified ticket
+* `rtadmincc <ticket> <admincc email>`: add the specified email as an AdminCC for the specified ticket
