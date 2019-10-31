@@ -22,7 +22,7 @@
 * `off <name>`: tell <name> to fuck off (FOAAS)
 * `rfo [<name>]`: random FOAAS selection (FOAAS)
 * `rimshot`: print url for rimshot sound
-* `roll`: roll the dice, choose d4, d6 (default), d8, d10, d12, or d20
+* `roll [d4|d6|d8|d10|d12|d20]`: roll the selected die, `d6` is default if not provided
 * `roy`: every tech support call ever
 * `rum`: say something piratey
 * `spell <word>`: Simple spellchecker, looks up <word> and suggests replacements if needed
