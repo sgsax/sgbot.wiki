@@ -10,6 +10,7 @@
 * `everything`: fuck everything (FOAAS)
 * `everyone`: everyone can go and fuck off (FOAAS)
 * `flip`: flip a coin
+* `friday`: Is it Friday yet?
 * `google`: google that shit
 * `gtfo`: time to go
 * `help`: Display this help
