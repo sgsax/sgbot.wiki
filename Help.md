@@ -21,6 +21,7 @@
 * `lunch`: how long until next K-SLUG lunch?
 * `no`: fuck no (FOAAS)
 * `off <name>`: tell <name> to fuck off (FOAAS)
+* `plam`: because sometimes facepalm isn't enough
 * `rfo [<name>]`: random FOAAS selection (FOAAS)
 * `rimshot`: print url for rimshot sound
 * `roll [d4|d6|d8|d10|d12|d20]`: roll the selected die, `d6` is default if not provided
