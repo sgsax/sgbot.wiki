@@ -5,6 +5,7 @@
 * `bofh`: Display witty fortunes for sysadmins
 * `calc <formula>`: Simple, in-line calculator, evaluates <formula> and returns the answer
 * `cool`: silly response to this statement
+* `dns`: It's always DNS
 * `doh`: play Homer sound
 * `donut <name>`: tell <name> to go and take a flying fuck at a rolling donut (FOAAS)
 * `everything`: fuck everything (FOAAS)
